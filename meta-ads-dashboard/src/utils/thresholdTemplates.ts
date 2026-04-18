@@ -1,0 +1,88 @@
+import type { ThresholdTemplate } from '../types';
+
+export const THRESHOLD_TEMPLATES: ThresholdTemplate[] = [
+  {
+    id: 'real_estate',
+    name: 'Immobilier',
+    industry: 'real_estate',
+    thresholds: {
+      cpl: 20,
+      cpm: 30,
+      conversionRate: 12,
+      dailyBudget: 200,
+      minLeadsPerDay: 5,
+      ctrDropPercent: 40,
+      spendSpikeMultiplier: 2,
+    },
+  },
+  {
+    id: 'services_b2b',
+    name: 'Services B2B',
+    industry: 'services_b2b',
+    thresholds: {
+      cpl: 15,
+      cpm: 25,
+      conversionRate: 15,
+      dailyBudget: 150,
+      minLeadsPerDay: 3,
+      ctrDropPercent: 40,
+      spendSpikeMultiplier: 2,
+    },
+  },
+  {
+    id: 'ecommerce',
+    name: 'Commerce en ligne',
+    industry: 'ecommerce',
+    thresholds: {
+      cpl: 10,
+      cpm: 20,
+      conversionRate: 18,
+      dailyBudget: 300,
+      minLeadsPerDay: 10,
+      ctrDropPercent: 40,
+      spendSpikeMultiplier: 2,
+    },
+  },
+  {
+    id: 'healthcare',
+    name: 'Santé',
+    industry: 'healthcare',
+    thresholds: {
+      cpl: 25,
+      cpm: 35,
+      conversionRate: 10,
+      dailyBudget: 250,
+      minLeadsPerDay: 3,
+      ctrDropPercent: 40,
+      spendSpikeMultiplier: 2,
+    },
+  },
+  {
+    id: 'finance',
+    name: 'Finance',
+    industry: 'finance',
+    thresholds: {
+      cpl: 30,
+      cpm: 40,
+      conversionRate: 8,
+      dailyBudget: 400,
+      minLeadsPerDay: 2,
+      ctrDropPercent: 40,
+      spendSpikeMultiplier: 2,
+    },
+  },
+  {
+    id: 'education',
+    name: 'Éducation',
+    industry: 'education',
+    thresholds: {
+      cpl: 12,
+      cpm: 22,
+      conversionRate: 20,
+      dailyBudget: 100,
+      minLeadsPerDay: 5,
+      ctrDropPercent: 40,
+      spendSpikeMultiplier: 2,
+    },
+  },
+];
